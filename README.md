@@ -1,6 +1,14 @@
 Hello, i am a human and i do some simple things, like a programming language from scratch.\
 Also, i am Brazilian.
 
+```c
+#include <stdio.h>
+
+int main(int, char**){
+  puts("I like C");
+  return 0;
+}
+```
 <!---- 👋 Hi, I’m @DaviAlmada-MensaBrasilJB--->
 <!---- 👀 I’m interested in create apps and games.--->
 <!--- - 🌱 I’m currently learning P5.js.--->
